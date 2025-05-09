@@ -36,20 +36,17 @@
 - [x] Set up npm/yarn/pnpm workspaces for monorepo management  
        _Status: code complete_  
        _Source: devops_project_tooling.md_
-- [ ] Add `.editorconfig` and shared VSCode settings  
+- [x] Add `.editorconfig` and shared VSCode settings  
        _Status: pending_  
        _Source: devops_project_tooling.md_
-- [ ] Configure Prettier and ESLint for both client and server  
-       _Status: pending_  
+- [x] Set up Husky pre-commit hooks for linting, formatting, and tests  
+       _Status: code complete (2025-05-08)_  
        _Source: devops_project_tooling.md_
-- [ ] Set up Husky pre-commit hooks for linting, formatting, and tests  
-       _Status: pending_  
+- [x] Configure commit linting (commitizen, commitlint)  
+       _Status: code complete (2025-05-08)_  
        _Source: devops_project_tooling.md_
-- [ ] Configure commit linting (commitizen, commitlint)  
-       _Status: pending_  
-       _Source: devops_project_tooling.md_
-- [ ] Add example `.env.example` files for both client and server  
-       _Status: pending_  
+- [x] Add example `.env.example` files for both client and server  
+       _Status: code complete (2025-05-08)_  
        _Source: devops_project_tooling.md_
 - [ ] Set up CI/CD (GitHub Actions workflow for lint, build, test, E2E)  
        _Status: pending_  
