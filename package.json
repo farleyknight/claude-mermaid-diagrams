@@ -21,9 +21,15 @@
     "test:e2e": "npm run test:e2e --workspaces"
   },
   "devDependencies": {
+    "@commitlint/config-conventional": "^19.8.1",
+    "@typescript-eslint/eslint-plugin": "^8.32.0",
+    "@typescript-eslint/parser": "^8.32.0",
+    "commitlint": "^18.0.0",
     "eslint": "^8.0.0",
-    "prettier": "^3.0.0",
+    "eslint-config-prettier": "^10.1.3",
+    "eslint-plugin-prettier": "^5.4.0",
+    "eslint-plugin-vue": "^10.1.0",
     "husky": "^8.0.0",
-    "commitlint": "^18.0.0"
+    "prettier": "^3.0.0"
   }
 }

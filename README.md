@@ -1,18 +1,22 @@
 # Next Project: Claude-Powered Mermaid Diagram Generator
 
 ## Overview
+
 This project is a simple web application that leverages the Claude LLM to generate Mermaid diagrams from Java source files. The app allows users to select Java files to include in the context for the LLM, which then produces a Mermaid diagram based on the provided code. There is no preprocessing or analysis of the Java files—they are included in their entirety, regardless of size.
 
 ## Components
 
 1. **Claude LLM Integration**
+
    - The app sends prompts and Java source file contents directly to the Claude LLM API.
    - Claude returns a Mermaid diagram (in text format) based on the provided context.
 
 2. **Mermaid Diagram Output**
+
    - The response from Claude is rendered as a live Mermaid diagram in the web interface.
 
 3. **Web Interface**
+
    - Users can upload or select Java files to include in the prompt context.
    - Users can view the generated Mermaid diagram and the raw Mermaid code.
    - Simple, user-friendly UI.
@@ -22,17 +26,20 @@ This project is a simple web application that leverages the Claude LLM to genera
    - Files are sent as-is to the Claude LLM (no size checks, no parsing, no filtering).
 
 ## Goals
+
 - Minimal viable product for rapid prototyping.
 - No dependency on VSCode or any editor.
 - Focus on end-to-end flow: Java file(s) → Claude → Mermaid diagram → User.
 
 ## Stretch Ideas (Future)
+
 - Add file size warnings or limits.
 - Allow basic file preview before sending.
 - Support other LLMs or diagram formats.
 - Add basic prompt customization.
 
 ## Why This Approach?
+
 - Fast to build and iterate.
 - No complex adapters or abstractions.
 - Focused on user value and rapid feedback.
@@ -62,6 +69,7 @@ claude-mermaid-diagrams/
 ## Scripts
 
 ### Root Scripts (run from project root)
+
 - `npm run bootstrap` — Install all dependencies for root, client, and server
 - `npm run lint` — Lint all code (client & server)
 - `npm run format` — Format all code with Prettier
@@ -70,6 +78,7 @@ claude-mermaid-diagrams/
 - `npm run test:e2e` — Run all end-to-end tests
 
 ### Client Scripts (run from `client/`)
+
 - `npm run dev` — Start Vite dev server
 - `npm run build` — Build frontend
 - `npm run preview` — Preview production build
@@ -79,6 +88,7 @@ claude-mermaid-diagrams/
 - `npm run test:e2e` — Run Playwright E2E tests
 
 ### Server Scripts (run from `server/`)
+
 - `npm run dev` — Start backend in watch mode (ts-node-dev)
 - `npm run build` — Build backend (TypeScript)
 - `npm start` — Run built backend

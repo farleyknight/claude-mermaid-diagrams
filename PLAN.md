@@ -1,6 +1,7 @@
 # Project Plan: Claude-Powered Mermaid Diagram Generator
 
 ## Project Overview
+
 This project is a web application that lets users upload Java files, sends them to the Claude LLM, and receives a Mermaid diagram in response, which is rendered live in the browser. The focus is on building a minimal viable product (MVP) quickly, with a simple and user-friendly interface.
 
 ---
@@ -45,34 +46,42 @@ claude-mermaid-diagrams/
 ### Client (Vue) File/Component Details
 
 - **src/main.js (or main.ts)**
+
   - Entry point. Mounts the Vue app, sets up router and store.
 
 - **src/App.vue**
+
   - Root component. Layout shell for the app. Includes header and main content area.
 
 - **src/views/Home.vue**
+
   - Main page view. Hosts upload, diagram, and file list components.
 
 - **src/components/FileUpload.vue**
+
   - Component for file selection (drag-and-drop and file picker).
   - Props: none. Emits: `files-selected`.
   - Methods: `handleFiles(files)`, `onDrop(event)`, `onFileInputChange(event)`.
 
 - **src/components/FileList.vue**
+
   - Shows list of selected files (name, size).
   - Props: `files`. Emits: `remove-file(index)`.
   - Methods: `removeFile(index)`.
 
 - **src/components/DiagramViewer.vue**
+
   - Renders Mermaid diagram from string.
   - Props: `diagramCode`. Uses Mermaid.js or vue-mermaid-string.
   - Methods: `renderMermaid()`, error handling for invalid diagrams.
 
 - **src/components/ErrorAlert.vue**
+
   - Displays error messages.
   - Props: `message`.
 
 - **src/api/claude.js (or claude.ts)**
+
   - API client for backend communication.
   - Functions:
     - `generateDiagram(files: File[]): Promise<{ diagram: string, raw: string }>`
@@ -84,23 +93,27 @@ claude-mermaid-diagrams/
 ### Server (Express) File Details
 
 - **src/app.js (or app.ts)**
+
   - Main Express app entry.
   - Sets up middleware, routes, error handling.
   - Functions:
     - `startServer()`
 
 - **src/routes/claude.js (or claude.ts)**
+
   - Express router for `/api/claude` endpoint.
   - Functions:
     - `router.post('/', claudeController.generateDiagram)`
 
 - **src/controllers/claudeController.js (or claudeController.ts)**
+
   - Controller logic for handling diagram generation requests.
   - Functions:
     - `generateDiagram(req, res)`
       - Receives files/prompt from frontend, builds prompt, calls Claude API, returns Mermaid code.
 
 - **src/utils/promptBuilder.js (or promptBuilder.ts)**
+
   - Helper for constructing Claude prompt from Java file contents.
   - Functions:
     - `buildPrompt(files: Array<{name: string, content: string}>): string`
@@ -113,6 +126,7 @@ claude-mermaid-diagrams/
 ## Testing Strategy (Unit & End-to-End)
 
 ### Frontend (Vue + TypeScript)
+
 - **Unit Tests**
   - Framework: `vitest` (preferred for Vite projects) or `jest`
   - Location: `/client/tests/unit/`
@@ -126,6 +140,7 @@ claude-mermaid-diagrams/
   - Scripts: `npm run test:e2e`
 
 ### Backend (Express + TypeScript)
+
 - **Unit Tests**
   - Framework: `jest` (with `ts-jest`) or `vitest`
   - Location: `/server/tests/unit/`
@@ -138,6 +153,7 @@ claude-mermaid-diagrams/
   - Scripts: `npm run test:integration`
 
 ### Example Test Scripts (in package.json)
+
 - `test:unit`: Runs unit tests (Vitest or Jest)
 - `test:e2e`: Runs end-to-end tests (Cypress or Playwright)
 - `test:integration`: Runs backend API/integration tests
@@ -149,6 +165,7 @@ claude-mermaid-diagrams/
 ## Phase 1: MVP Implementation (Vue + Express)
 
 ### 1. Claude LLM API Integration (Express Backend)
+
 - Research and obtain API access credentials (key, endpoint, usage limits)
 - Implement Express.js backend route to proxy requests to Claude API (manage API key securely, avoid CORS issues)
 - Define API endpoint for frontend to send Java files and receive Mermaid output
@@ -156,6 +173,7 @@ claude-mermaid-diagrams/
 - Store API key in environment variable (dotenv)
 
 ### 2. File Upload and Handling (Vue Frontend)
+
 - Design Vue component for file upload (drag-and-drop and file picker)
 - Allow multiple file selection (restrict to .java extension)
 - Use FileReader API to read file contents as text in browser
@@ -164,6 +182,7 @@ claude-mermaid-diagrams/
 - Provide option to remove a file from the selection before sending
 
 ### 3. Prompt Construction & Sending (Vue <-> Express)
+
 - Combine contents of all selected Java files into a single prompt string in frontend
 - Add prompt instructions/context for Claude (e.g., "Generate a Mermaid diagram for the following Java code:")
 - Send POST request from Vue to Express backend with prompt and file contents
@@ -171,6 +190,7 @@ claude-mermaid-diagrams/
 - Handle and display API errors (invalid file, rate limit, etc.) in frontend
 
 ### 4. Rendering Mermaid Diagrams (Vue Frontend)
+
 - Integrate Mermaid.js (or vue-mermaid-string) for client-side rendering
 - Parse and render Mermaid diagram from Express/Claude response
 - Display the diagram in a dedicated UI section
@@ -178,6 +198,7 @@ claude-mermaid-diagrams/
 - Handle and display Mermaid rendering errors (invalid syntax, etc.)
 
 ### 5. Basic UI/UX (Vue Frontend)
+
 - Design clean, minimal layout (header, upload area, diagram area, code area)
 - Add clear step-by-step instructions for users
 - Show progress/loading indicators for file upload and API calls
@@ -186,12 +207,14 @@ claude-mermaid-diagrams/
 - Add basic accessibility (labels, focus, keyboard navigation)
 
 ### 6. Project Setup & Tooling
+
 - Initialize monorepo or structured folders: `/client` (Vue), `/server` (Express)
 - Set up code formatting (Prettier), linting (ESLint), and type checking (TypeScript for both front and back)
 - Add README instructions for setup and running locally (npm scripts for both client and server)
 - Version control with sensible .gitignore (Node, Vue, env, logs)
 
 ### 7. Testing (MVP level)
+
 - Manual test plan for all user flows (upload, generate, errors)
 - (Optional) Add basic automated tests: Jest/Vitest for Vue, Supertest for Express
 
@@ -200,6 +223,7 @@ claude-mermaid-diagrams/
 ## Planned Dependencies for package.json
 
 ### Client (Vue)
+
 - `vue` (core framework)
 - `@vue/cli` or `vite` (project scaffolding/build tool)
 - `vue-router` (routing, if needed)
@@ -213,6 +237,7 @@ claude-mermaid-diagrams/
 - `@testing-library/vue` (component testing)
 
 ### Server (Express)
+
 - `express` (core framework)
 - `cors` (CORS middleware)
 - `dotenv` (env variable management)
@@ -224,13 +249,13 @@ claude-mermaid-diagrams/
 - `jest` or `mocha`/`chai`/`supertest` (testing)
 
 ### Dev Tools (Root or Both)
+
 - `concurrently` (run client and server together in dev mode)
 - `cross-env` (set env vars in npm scripts)
 
 ---
 
 Add or adjust dependencies as needed based on feature growth. Consider splitting `package.json` into `/client/package.json` and `/server/package.json` for clarity and independent installs/scripts.
-
 
 ## Phase 2: Polishing & User Experience
 
@@ -253,6 +278,7 @@ Add or adjust dependencies as needed based on feature growth. Consider splitting
 ---
 
 ## Next Steps
+
 - Review this plan and adjust as needed
 - Break down each phase into GitHub issues or TODOs for tracking progress
 - Begin implementation with Phase 1: MVP
