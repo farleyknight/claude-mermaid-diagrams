@@ -1,0 +1,29 @@
+{
+  "name": "claude-mermaid-diagrams",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude-powered Mermaid Diagram Generator (Vue + Express Monorepo)",
+  "author": "",
+  "license": "MIT",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "bootstrap": "npm install --workspaces --include-workspace-root",
+    "lint": "eslint . --ext .js,.ts,.vue",
+    "format": "prettier --write .",
+    "test": "npm run test --workspaces",
+    "test:unit": "npm run test:unit --workspaces",
+    "test:e2e": "npm run test:e2e --workspaces"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "husky": "^8.0.0",
+    "commitlint": "^18.0.0"
+  }
+}
