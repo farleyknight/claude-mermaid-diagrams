@@ -1,0 +1,1 @@
+# Usage Instructions\n\n1. Upload one or more Java files.\n2. Optionally enter instructions (e.g., \"Only show class relationships\").\n3. Click **Generate Diagram**.\n4. View the rendered diagram and raw Mermaid code.\n5. Use **Copy Diagram** or **Download .mmd** as needed.\n

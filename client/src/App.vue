@@ -1,21 +1,19 @@
-<script setup>
-import HelloWorld from './components/HelloWorld.vue'
-import BackendHealth from './components/BackendHealth.vue'
+<script setup lang="ts">
+import HomeView from './views/Home.vue';
 </script>
 
 <template>
-  <div class="container">
-    <h1>Claude Mermaid Diagram Generator</h1>
-    <BackendHealth />
+  <div class="app-container">
+    <HomeView />
   </div>
 </template>
 
+
 <style scoped>
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
+.app-container {
+  min-height: 100vh;
+  background: #f5f7fa;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
 }
 .logo:hover {
   filter: drop-shadow(0 0 2em #646cffaa);

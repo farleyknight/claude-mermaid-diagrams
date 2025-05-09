@@ -1,0 +1,1 @@
+# Features\n\n- Upload multiple Java files\n- Add custom instructions for diagram generation\n- Generate Mermaid diagrams using Claude API\n- Copy diagram code to clipboard\n- Download diagram as `.mmd` file\n- Clear error messages and feedback\n

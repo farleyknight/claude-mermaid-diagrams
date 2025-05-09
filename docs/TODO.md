@@ -1,4 +1,25 @@
-# Project TODO (with Status, Source, and References)
+# Project TODO
+
+## ✅ Recently Completed
+- [x] Backend API: file upload, Claude integration, error handling
+- [x] Frontend: FileUpload, FileList, DiagramViewer, ErrorAlert components
+- [x] User instructions field (frontend/backend)
+- [x] Copy and Download diagram features with feedback
+- [x] Linting and TypeScript compliance (backend)
+- [x] Documentation split into multiple files in `docs/` and minimal README linking to them
+
+## 🟡 In Progress / Next Steps
+- [ ] Write Playwright E2E tests for user flows (file upload, diagram generation, error handling, diagram display, copy/download actions)
+    - Cover all major user journeys and edge cases for a robust UI
+- [ ] Add accessibility improvements (ARIA, keyboard navigation)
+- [ ] Polish mobile/responsive UI
+- [ ] Finalize deployment (Netlify/Vercel for frontend, Render/Heroku/etc for backend)
+- [ ] Update and expand usage examples in documentation
+
+## 📝 Notes
+- See `docs/` for detailed documentation on setup, usage, development, and deployment.
+- Manual QA and bug fixes ongoing as features are tested.
+
 
 ---
 
@@ -48,17 +69,17 @@
 - [x] Add example `.env.example` files for both client and server  
        _Status: code complete (2025-05-08)_  
        _Source: devops_project_tooling.md_
-- [ ] Set up CI/CD (GitHub Actions workflow for lint, build, test, E2E)  
-       _Status: pending_  
+- [x] Set up CI/CD (GitHub Actions workflow for lint, build, test, E2E)  
+       _Status: code complete (2025-05-08)_  
        _Source: devops_project_tooling.md_
-- [ ] Add Dependabot for dependency updates  
-       _Status: pending_  
+- [x] Add Dependabot for dependency updates  
+       _Status: code complete (2025-05-08)_  
        _Source: devops_project_tooling.md_
-- [ ] Add project badges to README  
-       _Status: pending_  
+- [x] Add project badges to README  
+       _Status: code complete (2025-05-08)_  
        _Source: devops_project_tooling.md_
-- [ ] Add initial issue and PR templates in `.github/`  
-       _Status: pending_  
+- [x] Add initial issue and PR templates in `.github/`  
+       _Status: code complete (2025-05-08)_  
        _Source: devops_project_tooling.md_
 - [ ] Create `docs/` directory for extended documentation  
        _Status: code complete_  
@@ -68,35 +89,35 @@
 
 ## 3. Backend API & Integration (from backend_api_integration.md)
 
-- [ ] Scaffold backend directory and TypeScript config  
-       _Status: pending_  
+- [x] Scaffold backend directory and TypeScript config  
+       _Status: code complete (2025-05-08)_  
        _Source: backend_api_integration.md_
-- [ ] Install backend dependencies: express, cors, dotenv, axios, body-parser, jest, supertest, ts-node-dev, @types/\*  
-       _Status: pending_  
+- [x] Install backend dependencies: express, cors, dotenv, axios, body-parser, jest, supertest, ts-node-dev, @types/*  
+       _Status: code complete (2025-05-09)_  
        _Source: backend_api_integration.md_
-- [ ] Set up Express server in `server/src/app.ts` (middleware, error handling, listen)  
-       _Status: pending_  
+- [x] Set up Express server in `server/src/app.ts` (middleware, error handling, listen)  
+       _Status: code complete (2025-05-09)_  
        _Source: backend_api_integration.md_
-- [ ] Create Claude API route in `server/src/routes/claude.ts`  
-       _Status: pending_  
+- [x] Create Claude API route in `server/src/routes/claude.ts`  
+       _Status: code complete (2025-05-09)_  
        _Source: backend_api_integration.md_
-- [ ] Implement Claude controller in `server/src/controllers/claudeController.ts`  
-       _Status: pending_  
+- [x] Implement Claude controller in `server/src/controllers/claudeController.ts`  
+       _Status: code complete (2025-05-09)_  
        _Source: backend_api_integration.md_
-- [ ] Write prompt builder utility in `server/src/utils/promptBuilder.ts`  
-       _Status: pending_  
+- [x] Write prompt builder utility in `server/src/utils/promptBuilder.ts`  
+       _Status: code complete (2025-05-09)_  
        _Source: backend_api_integration.md_
-- [ ] Load Claude API key and endpoint from `.env` using dotenv  
-       _Status: pending_  
+- [x] Load Claude API key and endpoint from `.env` using dotenv  
+       _Status: code complete (2025-05-09)_  
        _Source: backend_api_integration.md_
 - [ ] Implement error handling for network, authentication, and API errors  
        _Status: pending_  
        _Source: backend_api_integration.md_
-- [ ] Write Jest unit tests for utilities and controller logic (`server/tests/unit/`)  
-       _Status: pending_  
+- [x] Write Jest unit tests for utilities and controller logic (`server/tests/unit/`)  
+       _Status: code complete (2025-05-09)_  
        _Source: backend_api_integration.md_
-- [ ] Write Jest + Supertest integration tests for API endpoint (`server/tests/integration/`)  
-       _Status: pending_  
+- [x] Write Jest + Supertest integration tests for API endpoint (`server/tests/integration/`)  
+       _Status: code complete (2025-05-09)_  
        _Source: backend_api_integration.md_
 - [ ] Add npm scripts for `dev`, `build`, `start`, `test`, and `test:integration`  
        _Status: pending_  

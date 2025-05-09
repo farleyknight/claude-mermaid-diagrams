@@ -1,0 +1,1 @@
+# Deployment Tips\n\n- Deploy the frontend (client) to Netlify, Vercel, or similar static hosting.\n- Deploy the backend (server) to Render, Railway, Fly.io, Heroku, etc.\n- Set environment variables securely in production.\n

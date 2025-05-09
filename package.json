@@ -19,7 +19,7 @@
     "format": "prettier --write .",
     "test": "npm run test --workspaces",
     "test:unit": "npm run test:unit --workspaces",
-    "test:e2e": "npm run test:e2e --workspaces",
+    "test:e2e": "cd client && npx playwright test",
     "commit": "cz"
   },
   "config": {

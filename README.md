@@ -1,3 +1,7 @@
+[![CI](https://github.com/farleyknight/claude-mermaid-diagrams/actions/workflows/ci.yml/badge.svg)](https://github.com/farleyknight/claude-mermaid-diagrams/actions/workflows/ci.yml)
+[![Dependencies](https://img.shields.io/librariesio/release/npm/claude-mermaid-diagrams)](https://libraries.io/npm/claude-mermaid-diagrams)
+[![License](https://img.shields.io/github/license/farleyknight/claude-mermaid-diagrams)](LICENSE)
+
 # Next Project: Claude-Powered Mermaid Diagram Generator
 
 ## Overview

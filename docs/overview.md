@@ -1,0 +1,1 @@
+# Project Overview\n\nClaude Mermaid Diagrams is a web application that lets you upload Java files and generate Mermaid diagrams using the Claude API. It features file upload, custom user instructions, robust error handling, and convenient copy/download options for generated diagrams.\n
