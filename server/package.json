@@ -23,7 +23,7 @@
     "@types/cors": "^2.8.18",
     "@types/express": "^4.17.21",
     "@types/jest": "^29.5.14",
-    "@types/node": "^20.17.46",
+    "@types/node": "^24.0.10",
     "@types/supertest": "^6.0.3",
     "axios": "^1.9.0",
     "body-parser": "^2.2.0",
